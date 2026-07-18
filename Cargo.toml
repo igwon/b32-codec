@@ -1,0 +1,9 @@
+[package]
+name = "b32-codec"
+version = "0.1.0"
+edition = "2021"
+authors = ["igwon"]
+description = "Base32 encoder and decoder with configurable padding"
+license = "MIT"
+
+[dependencies]
